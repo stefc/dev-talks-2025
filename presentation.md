@@ -10,39 +10,46 @@ theme: default
 code.talks 2025 Official Recap – After Conference Movie
 https://youtu.be/F_cNgDKH81g
 
+Hier Übersicht über alle Talks der zwei Tage
+
+https://codetalks.com/talks
+
+Und hier eine Playlist auf Youtube mit den Aufzeichnungen der Talks
+https://youtube.com/playlist?list=PLmByTtq_jZj2ro15sYFKBIt_Ar6KQkLlc&si=i3UB5ldL3rsfgr_Q
+
+
 ---
 
 ## Day 1 
 
 * 21st cCentury C++ - Bjarne Stroustrup 
-https://youtu.be/whTD3USrx48
-
 * Fireside Chat: The Evolution and Future of C++ with Bjarne Stroustrup
-https://youtu.be/ZSlPnQhFI8s
-
 * Ransomware, Reality, and Recovery –The Qilin Attack on guenstiger.de - T. Mallwitz
-https://youtu.be/f0b2Gwd0lqY
-
 * In Praise of Normal Engineers - Charity Majors
-https://youtu.be/Z7esBW5ewSk
-
 * Gen Z’s Attitude: A Tech Exec, Lecturer & Mum’s Perspective - Slobodanka Sersik
-https://youtu.be/N5HS5Xhefwg
-
 * ML In Particle Physics - Yuval Frid 
-https://youtu.be/dyJq6Toja-U
-
 * Virtual Actors: Object-Oriented Programming That Automatically Scales- Heiner Wolf 
-https://youtu.be/uoOZgs-oEuA
-
 * Rethinking Error Handling for Modern Software - Florian Wilhelm
-https://youtu.be/uxK6e3Grgv4
-
 * GitHub Coding Agents in Action: Solving Real-World DevOps Challenges - Neno Loje / Marc Müller  
-https://youtu.be/kP7MZ9n0CA0
-
 * Simplyfiy - Uwe Friedrichsen 
-https://youtu.be/Psx6Md-zQj0
+
+
+## Day 2
+
+* Aplying Merketrees to Monitoring - Anthony Alaribe 
+* AI is not Software - Stephan Schmidt 
+* Stage Separation: The Decisive Moment to Leave Legacy Behind - P. Kluge, P. Grote
+* Linking Backstage and GitHub Copilot - Erik Doernenburg 
+* Testen ist heute, morgen sind Formale Methoden - Michael Sperber
+* Wenn Shared Code zur Organisationsfrage wird - Christoph Beylage
+* F*ck Feature Branches - Felix Fischer
+* How to finally delete the Stuff - Melanie Patrick
+* From Pi to Cluster: A Tale of Clusters and Chaos - Verena Traub
+* Rust Beyond The Hype - Matthias Endler 
+* Nix(OS): How to enjoy reproducible setups - Mika Zimina 
+* Rethinking Error Handling for Modern Software - Florian Wilhelm
+* Biological Qubits & How We Can Address Them - Alex Waldherr
+* What Game Development’s Next Era Means for the Rest of Tech - John Romero
 
 
 ---
@@ -112,114 +119,108 @@ https://youtu.be/uxK6e3Grgv4
 
 https://youtu.be/kP7MZ9n0CA0
 
+Dieser Talk hat mich getriggert jetzt in meinem Urlaub mal mit dem Thema Github Copliot und den Coding Agents zu beschäfitgen.
+
 ### Simplyfiy - Uwe Friedrichsen 
 
 https://youtu.be/Psx6Md-zQj0
 
+Wie fängt man die permanent steigende Komplexität die uns heutzutage umgibt wieder ein. 
+
+---
+
+## Day 2
+
+### Aplying Merketrees to Monitoring - Anthony Alaribe 
+
+https://youtu.be/UO2IK1K_OMk
+
+Interessanter Ansatz um eine große Datenmenge (in dem Fall Monitordaten) analysier bar zu bekommen. Es geschieht mit sogenannten Merkletrees. 
+
+### AI is not Software - Stephan Schmidt 
+
+https://youtu.be/4hawy87HJVM
+
+Einer der besten Talks der zwei Tage und ein begnadeter Speaker. Er spannte den Bogen von Rechnen mit Fingern, Rechenstab, analog Rechner, Taschenrechner, Programmieren und letztendlich AI. 
+
+### Linking Backstage and GitHub Copilot - Erik Doernenburg 
+
+https://youtu.be/fkJfJG2v10I
+
+Der Talk hat mich gefordert war sehr tief. Wenn ich es richtig verstanden habe werden auf interne Dokumente z.B. unsere Dienstanweisungen sogenannte Wordvectoren gebaut und können dann mit LLMs abgefragt werden ohne alle Dokumente bekannt zu geben.
+
+### Rust Beyond The Hype - Matthias Endler 
+
+https://youtu.be/AkBnXrKmcvw
+
+Einen Status Quo Bericht über Rust wurde hier gegeben. 
 
 ---
 
 ## Day 2
 
 
+### Stage Separation: The Decisive Moment to Leave Legacy Behind - P. Kluge, P. Grote
+
+https://youtu.be/XBmu5wB10xc
+
+### Testen ist heute, morgen sind Formale Methoden - Michael Sperber
+
+https://youtu.be/qwR9CQfb2_Q
+
+### Wenn Shared Code zur Organisationsfrage wird - Christoph Beylage
+
+https://youtu.be/oDhIrJL_3TE
+
+Ein Livebericht was passieren kann wenn Shared Code eingesetzt wird und dann mit externen Partner integriert wird. Von der Haspa.
+
+### From Pi to Cluster: A Tale of Clusters and Chaos - Verena Traub
+
+https://youtu.be/OmUgqzqDBks
+
+Ein Fun Talk während der Mittaspause. Wie errichtet man einen Kubernetes Cluster auf 4 Rasperyy Pi Computern und auf welche Probeme stösst man darauf.
+
+---
+
+## Day 2
+
+### How to finally delete the Stuff - Melanie Patrick
+
+https://youtu.be/zP1vlWnMRR0
+
+### Nix(OS): How to enjoy reproducible setups - Mika Zimina 
+
+https://youtu.be/PoydNf3yPuM
 
 
-Aplying Merketrees to Monitoring - Anthony Alaribe 
-https://youtu.be/UO2IK1K_OMk?si=sdhubTVhM4MbAYNj
+### F*ck Feature Branches - Felix Fischer
 
-AI is not Software - Stephan Schmidt 
-https://youtu.be/4hawy87HJVM?si=UWmDXCHJdWK1OAlV
+https://youtu.be/0i5ayO_aa-w
 
-Linking Backstage and GitHub Copilot - Erik Doernenburg 
-https://youtu.be/fkJfJG2v10I?si=Fq5GVtKIFSkqKdlT
+Felix hat ein wenig berichtet wo die Probleme mit Feature Branches liegen und was evtl. für ein Trunk Based Development spricht. Ist denke ich für uns mit relativ kleinen Teams und langen Release Intervallen eher uninteressant. Aber evtl. ändert sich das unter Umständen auch mal. 
 
-Rust Beyond The Hype - Matthias Endler 
-https://youtu.be/AkBnXrKmcvw?si=orOO8Wtt7w5qTfm2
+### Rethinking Error Handling for Modern Software - Florian Wilhelm
 
-
-
-
-
-Stage Separation: The Decisive Moment to Leave Legacy Behind - P. Kluge, P. Grote
-https://youtu.be/XBmu5wB10xc?si=rWRWgdkGHigPsd_f
-
-Testen ist heute, morgen sind Formale Methoden - Michael Sperber
-https://youtu.be/qwR9CQfb2_Q?si=8cgkpV-iy2QlqSpW
-
-Wenn Shared Code zur Organisationsfrage wird - Christoph Beylage
-https://youtu.be/oDhIrJL_3TE?si=by3mYgdgdNIOKbER
-
-From Pi to Cluster: A Tale of Clusters and Chaos - Verena Traub
-https://youtu.be/OmUgqzqDBks?si=lULQOBntaGQJ8xzT
-
-
-
-
-How to finally delete the Stuff - Melanie Patrick
-https://youtu.be/zP1vlWnMRR0?si=sNbyE8QgxZMQWk2e
-
-Nix(OS): How to enjoy reproducible setups - Mika Zimina 
-https://youtu.be/PoydNf3yPuM?si=NaFDkaeSy6mG89GU
-
-
-F*ck Feature Branches - Felix Fischer
-https://youtu.be/0i5ayO_aa-w?si=2VrZXOK3lW73DO1t
-
-Rethinking Error Handling for Modern Software - Florian Wilhelm
-https://youtu.be/uxK6e3Grgv4?si=GSU7QClv1WnBvVpb
-
-
-
-
-
-
-What Game Development’s Next Era Means for the Rest of Tech - John Romero
-https://youtu.be/3KcNiVujEgw?si=opi7sYA3ZX5nonTV
-
-
-Biological Qubits & How We Can Address Them - Alex Waldherr
-https://youtu.be/1dPowp-TSIo?si=Laz0FXhlBrUDSQlR
-
-
+https://youtu.be/uxK6e3Grgv4
 
 
 ---
 
-## Why Hamburg?
+## Day 2
 
-*   Vibrant tech scene
-*   Beautiful city with a rich history
-*   Easy to reach by train, plane or car
+### Biological Qubits & How We Can Address Them - Alex Waldherr
 
----
+https://youtu.be/1dPowp-TSIo
 
-## Topics
+### What Game Development’s Next Era Means for the Rest of Tech - John Romero
 
-*   Modern Web Development (React, Vue, Svelte)
-*   Cloud-Native Technologies (Kubernetes, Docker)
-*   AI and Machine Learning
-*   DevOps and CI/CD
-*   Cybersecurity
+https://youtu.be/3KcNiVujEgw
 
----
+Ein anderes Urgestein aus der Games Branche, John Romero hat berichtet wie AI die Spieleindustrie aus seiner Sicht zukünftig beeinflusst. Seine These ist das es sehr viel kleinere Studios geben wird, die sehr flexibel auf Trends in der Spieleindustrie eingehen können und wesentliche Artifakte von AI beziehen werden. 
 
-## Speakers
-
-*   **John Doe** - Senior Software Engineer at Google
-*   **Jane Smith** - Principal Engineer at Microsoft
-*   **Peter Jones** - Head of AI at a fancy startup
-
----
-
----
-
-## Networking
-
-Meet and greet with speakers and attendees.
-Join our evening event for drinks and music.
-
+Witzig ist das er ein LLM gefragt hat doch mal ein Doom Level zu entwickeln im Stil von John Romero.  War ein schöner Abschluss Talk nach den zwei Tagen.
 ---
 
 ## Thank you!
 
-Any Questions?
+Any Questions? 
