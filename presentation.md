@@ -10,13 +10,25 @@ theme: default
 code.talks 2025 Official Recap – After Conference Movie
 https://youtu.be/F_cNgDKH81g
 
+
+## Links
 Hier Übersicht über alle Talks der zwei Tage
 
 https://codetalks.com/talks
 
 Und hier eine Playlist auf Youtube mit den Aufzeichnungen der Talks
+
 https://youtube.com/playlist?list=PLmByTtq_jZj2ro15sYFKBIt_Ar6KQkLlc&si=i3UB5ldL3rsfgr_Q
 
+
+## Technical
+Wie lässt sich diese Präsentation anschauen:
+
+```bash
+git clone git@github.com:stefc/dev-talks-2025.git
+brew install slides
+slides presentation.md
+```
 
 ---
 
@@ -36,19 +48,17 @@ https://youtube.com/playlist?list=PLmByTtq_jZj2ro15sYFKBIt_Ar6KQkLlc&si=i3UB5ldL
 
 ## Day 2
 
-* Aplying Merketrees to Monitoring - Anthony Alaribe 
-* AI is not Software - Stephan Schmidt 
-* Stage Separation: The Decisive Moment to Leave Legacy Behind - P. Kluge, P. Grote
-* Linking Backstage and GitHub Copilot - Erik Doernenburg 
-* Testen ist heute, morgen sind Formale Methoden - Michael Sperber
-* Wenn Shared Code zur Organisationsfrage wird - Christoph Beylage
 * F*ck Feature Branches - Felix Fischer
-* How to finally delete the Stuff - Melanie Patrick
+* Aplying Merkletrees and LLMs to Monitoring - Anthony Alaribe 
 * From Pi to Cluster: A Tale of Clusters and Chaos - Verena Traub
-* Rust Beyond The Hype - Matthias Endler 
+* Wenn Shared Code zur Organisationsfrage wird - Christoph Beylage
+* AI is not Software - Stephan Schmidt 
 * Nix(OS): How to enjoy reproducible setups - Mika Zimina 
-* Rethinking Error Handling for Modern Software - Florian Wilhelm
+* How to finally delete the Stuff - Melanie Patrick
+* Testen ist heute, morgen sind Formale Methoden - Michael Sperber
+* Linking Backstage and GitHub Copilot - Erik Doernenburg 
 * Biological Qubits & How We Can Address Them - Alex Waldherr
+* Rust Beyond The Hype - Matthias Endler 
 * What Game Development’s Next Era Means for the Rest of Tech - John Romero
 
 
@@ -93,13 +103,13 @@ Die Speakerin hat in Ihrem Talk den Mhytos des supergenialen Entwicklers (10x De
 
 https://youtu.be/N5HS5Xhefwg
 
-Hier wird beschrieben wo der Unterschied bei der Gen Z so Milleniums, Gen X oder Boomers liegt. Evtl. interessant evtl. für Gruppenleitung oder Personalabteilung? 
+Hier wird beschrieben wo der Unterschied bei der Gen Z zu Milleniums, Gen X oder Boomers liegt. Evtl. interessant evtl. für Gruppenleitung oder Personalabteilung? 
 
 ### ML In Particle Physics - Yuval Frid 
 
 https://youtu.be/dyJq6Toja-U
 
-Mal ein etwas anderer Blick auf Machine Learning. Wie entdeckt man interessante Partikel wenn wir es mit 60 Terrabyte per Second haben. Man erstellt ein FPGA welches ein winziges Neural Network (NN) implementiert und das alles rausfiltert was wir eh schon erwarten. Übrig bleibt nur das unerwartete und das sind die Partikel die wir erforschen wollen. 
+Mal ein etwas anderer Blick auf Machine Learning. Wie entdeckt man interessante Partikel wenn wir es mit einem Datenaufkommen von 60 Terrabyte per Second haben. Man erstellt ein FPGA welches ein winziges Neural Network (NN) implementiert und das alles rausfiltert was wir eh schon erwarten. Übrig bleibt nur das unerwartete und das sind die Partikel die wir erforschen wollen. Als Infrastruktur benötigt man nur eine Maschine mit der zwei Protonen mit Lichtgeschwindigkeit aufeinander geschossen werden um dann zu neuen Teilchen zu transformieren. 
 
 ---
 
@@ -115,6 +125,8 @@ Hier wird nochmal das Konzept des Actor Programming erläutert und dessen Vortei
 
 https://youtu.be/uxK6e3Grgv4
 
+Wie gehen Entwickler mit Fehlern um, goto, break, exceptions, result types. Und wie nutzt man ResultTypes in einer Programmiersprache (Phyton) die das nicht unterstützt. 
+
 ### GitHub Coding Agents in Action: Solving Real-World DevOps Challenges - Neno Loje / Marc Müller  
 
 https://youtu.be/kP7MZ9n0CA0
@@ -125,11 +137,17 @@ Dieser Talk hat mich getriggert jetzt in meinem Urlaub mal mit dem Thema Github 
 
 https://youtu.be/Psx6Md-zQj0
 
-Wie fängt man die permanent steigende Komplexität die uns heutzutage umgibt wieder ein. 
+Wie fängt man die permanent steigende Komplexität die uns heutzutage umgibt wieder ein. Übrigends der Speaker war den ganzen Tag barfuss auf der Konferenz unterwegs, das hat mich beeindruckt. 
 
 ---
 
 ## Day 2
+
+### F*ck Feature Branches - Felix Fischer
+
+https://youtu.be/0i5ayO_aa-w
+
+Felix hat ein wenig berichtet wo die Probleme mit Feature Branches liegen und was evtl. für ein Trunk Based Development spricht. Ist denke ich für uns mit relativ kleinen Teams und langen Release Intervallen eher uninteressant. Aber evtl. ändert sich das unter Umständen auch mal. 
 
 ### Aplying Merketrees to Monitoring - Anthony Alaribe 
 
@@ -137,11 +155,42 @@ https://youtu.be/UO2IK1K_OMk
 
 Interessanter Ansatz um eine große Datenmenge (in dem Fall Monitordaten) analysier bar zu bekommen. Es geschieht mit sogenannten Merkletrees. 
 
+### From Pi to Cluster: A Tale of Clusters and Chaos - Verena Traub
+
+https://youtu.be/OmUgqzqDBks
+
+Ein Fun Talk während der Mittaspause. Wie errichtet man einen Kubernetes Cluster auf 4 Rasperyy Pi Computern und auf welche Probeme stösst man darauf.
+
+---
+
+## Day 2
+
+
+### Wenn Shared Code zur Organisationsfrage wird - Christoph Beylage
+
+https://youtu.be/oDhIrJL_3TE
+
+Ein Livebericht was passieren kann wenn Shared Code eingesetzt wird und dann mit externen Partner integriert wird. Von der Haspa.
+
 ### AI is not Software - Stephan Schmidt 
 
 https://youtu.be/4hawy87HJVM
 
-Einer der besten Talks der zwei Tage und ein begnadeter Speaker. Er spannte den Bogen von Rechnen mit Fingern, Rechenstab, analog Rechner, Taschenrechner, Programmieren und letztendlich AI. 
+Einer der besten Talks der zwei Tage und ein begnadeter Speaker. Er spannte den Bogen von Rechnen mit Fingern, Rechenstab, analog Rechner, Taschenrechner, Programmieren und letztendlich AI. Er hat das anhand der Entwicklung eines Minesweeper Spiels gezeigt.
+
+### Nix(OS): How to enjoy reproducible setups - Mika Zimina 
+
+https://youtu.be/PoydNf3yPuM
+
+Wer in der Situation ist das er mehre Linux und/oder MacOs Rechner zu konfigurieren, sollte sich diesen Talk einmal anschauen. Es geht um einen Packagemanager der mittels einer eigenen Language (Nix) die Configuration als Code abspeichert und somit das SetUp rekonstruierbar macht. Wenn z.B. ein neuer Rechner hinzukommt, etc. 
+
+---
+
+## Day 2
+
+### Testen ist heute, morgen sind Formale Methoden - Michael Sperber
+
+https://youtu.be/qwR9CQfb2_Q
 
 ### Linking Backstage and GitHub Copilot - Erik Doernenburg 
 
@@ -155,30 +204,7 @@ https://youtu.be/AkBnXrKmcvw
 
 Einen Status Quo Bericht über Rust wurde hier gegeben. 
 
----
 
-## Day 2
-
-
-### Stage Separation: The Decisive Moment to Leave Legacy Behind - P. Kluge, P. Grote
-
-https://youtu.be/XBmu5wB10xc
-
-### Testen ist heute, morgen sind Formale Methoden - Michael Sperber
-
-https://youtu.be/qwR9CQfb2_Q
-
-### Wenn Shared Code zur Organisationsfrage wird - Christoph Beylage
-
-https://youtu.be/oDhIrJL_3TE
-
-Ein Livebericht was passieren kann wenn Shared Code eingesetzt wird und dann mit externen Partner integriert wird. Von der Haspa.
-
-### From Pi to Cluster: A Tale of Clusters and Chaos - Verena Traub
-
-https://youtu.be/OmUgqzqDBks
-
-Ein Fun Talk während der Mittaspause. Wie errichtet man einen Kubernetes Cluster auf 4 Rasperyy Pi Computern und auf welche Probeme stösst man darauf.
 
 ---
 
@@ -188,16 +214,6 @@ Ein Fun Talk während der Mittaspause. Wie errichtet man einen Kubernetes Cluste
 
 https://youtu.be/zP1vlWnMRR0
 
-### Nix(OS): How to enjoy reproducible setups - Mika Zimina 
-
-https://youtu.be/PoydNf3yPuM
-
-
-### F*ck Feature Branches - Felix Fischer
-
-https://youtu.be/0i5ayO_aa-w
-
-Felix hat ein wenig berichtet wo die Probleme mit Feature Branches liegen und was evtl. für ein Trunk Based Development spricht. Ist denke ich für uns mit relativ kleinen Teams und langen Release Intervallen eher uninteressant. Aber evtl. ändert sich das unter Umständen auch mal. 
 
 ### Rethinking Error Handling for Modern Software - Florian Wilhelm
 
@@ -224,3 +240,9 @@ Witzig ist das er ein LLM gefragt hat doch mal ein Doom Level zu entwickeln im S
 ## Thank you!
 
 Any Questions? 
+
+Wer jetzt noch nicht genug von Talks hat dem kann ich folgendes TED Interview mit Linus Torvalds empfehlen
+
+https://youtu.be/o8NPllzkFhE
+
+Wer Fehler findet hier findet kann sie entweder behalten oder fixen und PR einstellen :) 
