@@ -54,8 +54,8 @@ slides presentation.md
 * Wenn Shared Code zur Organisationsfrage wird - Christoph Beylage
 * AI is not Software - Stephan Schmidt 
 * Nix(OS): How to enjoy reproducible setups - Mika Zimina 
-* How to finally delete the Stuff - Melanie Patrick
 * Testen ist heute, morgen sind Formale Methoden - Michael Sperber
+* How to finally delete the Stuff - Melanie Patrick
 * Linking Backstage and GitHub Copilot - Erik Doernenburg 
 * Biological Qubits & How We Can Address Them - Alex Waldherr
 * Rust Beyond The Hype - Matthias Endler 
@@ -66,13 +66,11 @@ slides presentation.md
 ## Day 1
 
 ### 21st cCentury C++ - Bjarne Stroustrup 
-
 https://youtu.be/whTD3USrx48
 
 Bjarne Stroustrup hat die Keynote des ersten Tages gehalten. Er ist der Erfinder der Programmiersprache C++. Er hat ein wenig erzählt über die Anfänge von C++ und wie die Weiterentwicklung derzeit geschieht und unter welchen Aspekten er Spracherweiterungen betrachtet. 
 
 ### Fireside Chat: The Evolution and Future of C++ - Bjarne Stroustrup
-
 https://youtu.be/ZSlPnQhFI8s
 
 Nach der Keynote gab es noch einen Fireside Chat bei dem er auch Fragen beantwortet hat. 
@@ -84,7 +82,6 @@ Er sagte auch das er als Erfinder von C++ auch von etlichen Organisationen einge
 Finde ich immer schön so aus der Nähe solche Urgesteine der Informatik mal live aus der Nähe zu erleben, auch wenn C++ von mir aus sehr weit weg ist.
 
 ### Ransomware, Reality, and Recovery –The Qilin Attack on guenstiger.de - T. Mallwitz
-
 https://youtu.be/Z7esBW5ewSk
 
 Hier konnte ich nicht vor Ort zuschauen weil der Kinosaal total überfüllt war, aber die Aufzeichnung war auch gut anzuschauen und kann ich jedem empfehlen der wissen will wie eine Ransomware Attacke abläuft. In diesem Fall hat es günstiger.de aus Hamburg erwischt, einer Tochter des Heise Verlags. Der Mallwitz erzählt sehr offen darüber wie der Angriff ablief und worauf es beim Wiederaufbau ankommt.
@@ -182,7 +179,7 @@ Einer der besten Talks der zwei Tage und ein begnadeter Speaker. Er spannte den 
 
 https://youtu.be/PoydNf3yPuM
 
-Wer in der Situation ist das er mehre Linux und/oder MacOs Rechner zu konfigurieren, sollte sich diesen Talk einmal anschauen. Es geht um einen Packagemanager der mittels einer eigenen Language (Nix) die Configuration als Code abspeichert und somit das SetUp rekonstruierbar macht. Wenn z.B. ein neuer Rechner hinzukommt, etc. 
+Wer in der Situation ist das er mehre Linux und/oder MacOs Rechner zu konfigurieren hat, sollte sich diesen Talk einmal anschauen. Es geht um einen Packagemanager der mittels einer eigenen Language (Nix) die Configuration als Code abspeichert und somit das SetUp rekonstruierbar macht. Wenn z.B. ein neuer Rechner hinzukommt, etc. 
 
 ---
 
@@ -192,33 +189,19 @@ Wer in der Situation ist das er mehre Linux und/oder MacOs Rechner zu konfigurie
 
 https://youtu.be/qwR9CQfb2_Q
 
-### Linking Backstage and GitHub Copilot - Erik Doernenburg 
-
-https://youtu.be/fkJfJG2v10I
-
-Der Talk hat mich gefordert war sehr tief. Wenn ich es richtig verstanden habe werden auf interne Dokumente z.B. unsere Dienstanweisungen sogenannte Wordvectoren gebaut und können dann mit LLMs abgefragt werden ohne alle Dokumente bekannt zu geben.
-
-### Rust Beyond The Hype - Matthias Endler 
-
-https://youtu.be/AkBnXrKmcvw
-
-Einen Status Quo Bericht über Rust wurde hier gegeben. 
-
-
-
----
-
-## Day 2
+Hier mal ein absolutes Informatik Thema, wie lässt sich Korrektheit eines Programmes beweisen. Wenn das möglich ist benötigen wir keine Unit-Tests.
 
 ### How to finally delete the Stuff - Melanie Patrick
 
 https://youtu.be/zP1vlWnMRR0
 
+Thema dieses Talks war, wir sollten neben dem Development nicht das Aufräumen vergessen. Deleting will auch gelernt sein. Kennt jemand das Wort "Hauptversionsnummererhöhungsangst" 
 
-### Rethinking Error Handling for Modern Software - Florian Wilhelm
+### Linking Backstage and GitHub Copilot - Erik Doernenburg 
 
-https://youtu.be/uxK6e3Grgv4
+https://youtu.be/fkJfJG2v10I
 
+Der Talk hat mich gefordert war sehr tief. Wenn ich es richtig verstanden habe werden auf interne Dokumente z.B. unsere Dienstanweisungen sogenannte Wordvectoren gebaut und können dann mit LLMs abgefragt werden ohne alle Dokumente bekannt zu geben.
 
 ---
 
@@ -227,6 +210,16 @@ https://youtu.be/uxK6e3Grgv4
 ### Biological Qubits & How We Can Address Them - Alex Waldherr
 
 https://youtu.be/1dPowp-TSIo
+
+So hier war die jüngste Speakerin am Start und hat darüber erzählt wie man flurizierende Quallen als Quantencomputer verwenden können. Aber vorsicht sie spricht sehr schnell in ihrem Talk aber ist absolut begeistert von dem Thema und der Funke springt schnell ins Publikum über. Ich denke wir werden in Zukunft noch mehr von ihr mitbekommen.  
+
+Wer noch mehr von Alex hören will der wirf u.a. hier fündig. https://youtu.be/RukH8rw00Lw
+
+### Rust Beyond The Hype - Matthias Endler 
+
+https://youtu.be/AkBnXrKmcvw
+
+Einen Status Quo Bericht über Rust wurde hier gegeben. Es wurde mehr über Themen wie Community und weniger über die Sprache berichtet. Aber ich habe nach der Konferenz mal erste Schritte mit Rust unternommen.   
 
 ### What Game Development’s Next Era Means for the Rest of Tech - John Romero
 
